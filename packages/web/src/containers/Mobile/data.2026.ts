@@ -18,6 +18,172 @@ export type Balance = (Omit<Item, "amount" | "min" | "net" | "sms"> & {
 
 export const balance: Balance = [
   {
+    date: "2026-12-01",
+    number: "183",
+    amount: 1.95, // ważne do 18 grudnia 2027
+    net: 1.91 * GB,
+    roaming: 11 * GB,
+    min: 111,
+    sms: 92,
+    // operations: [],
+  },
+  {
+    date: "2026-12-01",
+    number: "938",
+    amount: 5.29, // ważne do 14 listopada 2027
+    net: 1.36 * GB,
+    roaming: 1.71 * GB,
+    min: 130,
+    sms: 86,
+    // operations: [],
+  },
+  {
+    date: "2026-12-01",
+    number: "379",
+    amount: 1.37, // ważne do 24 listopada 2027
+    net: 2.14 * GB,
+    roaming: 8.59 * GB,
+    min: "1:22",
+    sms: 130,
+    // operations: [],
+  },
+  {
+    date: "2026-12-01",
+    number: "818",
+    amount: 2.97, // ważne do 30 listopada 2027
+    net: 2.08 * GB,
+    roaming: 3.09 * GB,
+    min: 255,
+    sms: 141,
+    // operations: [],
+  },
+  {
+    date: "2026-12-01",
+    number: "828",
+    amount: 2.25, // ważne do 30 listopada 2027
+    net: 391 * MB,
+    roaming: 12.37 * GB,
+    min: "83:19",
+    sms: 67,
+    // operations: [],
+  },
+  {
+    date: "2026-12-01",
+    number: "796",
+    // amount: 143.51, // straciły ważność
+    // amount: 148.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    amount: 143.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    // net: 1.99 * GB,
+    net: 2.99 * GB,
+    roaming: 5.16 * GB,
+    min: 10,
+    sms: 100,
+    operations: [
+      { amount: 5 },
+      {
+        amount: -5,
+        net: "1GB", // Pakiet 1 GB na 30 dni
+      },
+    ],
+  },
+  {
+    date: "2026-12-01",
+    number: "102",
+    roaming: 10.3 * GB,
+    net: 150.48 * GB,
+  },
+
+  {
+    date: "2026-11-25",
+    number: "183",
+    // amount: 5.95, // ważne do 18 listopada 2027
+    // amount: 25.95, // ważne do 18 grudnia 2027
+    amount: 1.95, // ważne do 18 grudnia 2027
+    net: 2.19 * GB,
+    // roaming: 7.9 * GB,
+    roaming: 11 * GB,
+    min: 111,
+    sms: 95,
+    operations: [
+      { amount: 20 },
+      {
+        amount: -9,
+        net: "2GB", // Pakiet 2 GB bez terminu ważności
+      },
+      {
+        amount: -15,
+        min: 100, // 100 min do innych sieci i na numery stacjonarne
+      },
+    ],
+  },
+  {
+    date: "2026-11-25",
+    number: "938",
+    amount: 5.29, // ważne do 14 listopada 2027
+    net: 1.41 * GB,
+    roaming: 1.71 * GB,
+    min: 130,
+    sms: 86,
+    operations: [],
+  },
+  {
+    date: "2026-11-25",
+    number: "379",
+    amount: 1.37, // ważne do 24 listopada 2027
+    net: 2.98 * GB,
+    roaming: 8.59 * GB,
+    min: "1:22",
+    sms: 130,
+    operations: [],
+  },
+  {
+    date: "2026-11-25",
+    number: "818",
+    amount: 2.97, // ważne do 30 listopada 2027
+    net: 2.11 * GB,
+    roaming: 3.09 * GB,
+    min: 255,
+    sms: 141,
+    operations: [],
+  },
+  {
+    date: "2026-11-25",
+    number: "828",
+    amount: 2.25, // ważne do 30 listopada 2027
+    net: 757 * MB,
+    roaming: 12.37 * GB,
+    min: "83:19",
+    sms: 67,
+    operations: [],
+  },
+  {
+    date: "2026-11-25",
+    number: "796",
+    // amount: 143.51, // tracą ważność dziś
+    // amount: 148.51, // stracą ważność za 5 dni / konto utraciło ważność / traci ważność dziś
+    amount: 143.51, // stracą ważność za 5 dni / konto utraciło ważność / traci ważność dziś
+    // net: 1.34 * GB,
+    net: 2.34 * GB,
+    // roaming: 3.44 * GB,
+    roaming: 5.16 * GB,
+    min: 10,
+    sms: 100,
+    operations: [
+      { amount: 5 },
+      {
+        amount: -5,
+        net: "1GB", // Pakiet 1 GB na 30 dni
+      },
+    ],
+  },
+  {
+    date: "2026-11-25",
+    number: "102",
+    roaming: 10.3 * GB,
+    net: 148.39 * GB,
+  },
+
+  {
     date: "2026-11-20",
     number: "183",
     amount: 5.95, // ważne do 18 listopada 2027
