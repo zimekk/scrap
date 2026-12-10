@@ -18,6 +18,95 @@ export type Balance = (Omit<Item, "amount" | "min" | "net" | "sms"> & {
 
 export const balance: Balance = [
   {
+    date: "2026-12-10",
+    number: "183",
+    amount: 1.95, // ważne do 18 grudnia 2027
+    net: 1.38 * GB,
+    roaming: 9.28 * GB,
+    min: 110,
+    sms: 92,
+    // operations: [],
+  },
+  {
+    date: "2026-12-10",
+    number: "938",
+    amount: 5.29, // ważne do 14 listopada 2027
+    net: 1.35 * GB,
+    roaming: 1.71 * GB,
+    min: 130,
+    sms: 86,
+    // operations: [],
+  },
+  {
+    date: "2026-12-10",
+    number: "379",
+    amount: 1.36, // ważne do 24 grudnia 2027
+    net: 9.92 * GB,
+    roaming: 10.31 * GB,
+    min: "1:22",
+    sms: 130,
+    operations: [],
+  },
+  {
+    date: "2026-12-10",
+    number: "818",
+    amount: 2.97, // ważne do 30 listopada 2027
+    net: 2 * GB,
+    roaming: 3.09 * GB,
+    min: 255,
+    sms: 141,
+    // operations: [],
+  },
+  {
+    date: "2026-12-10",
+    number: "828",
+    amount: 3.25, // ważne do 31 grudnia 2027
+    net: 1.65 * GB,
+    roaming: 12.37 * GB,
+    min: "81:48",
+    sms: 67,
+    operations: [],
+  },
+  {
+    date: "2026-12-10",
+    number: "796",
+    // amount: 143.51, // tracą ważność dziś / stracą ważność jutro / straciły ważność
+    // amount: 148.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    amount: 143.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    // net: 3.23 * GB,
+    // net: 3.19 * GB,
+    net: 4.19 * GB,
+    // roaming: 8.6 * GB,
+    roaming: 10.32 * GB,
+    min: 10,
+    sms: 100,
+    operations: [
+      { amount: 5 },
+      {
+        amount: -5,
+        net: "1GB", // Pakiet 1 GB na 30 dni
+      },
+    ],
+  },
+  {
+    date: "2026-12-10",
+    number: "102",
+    roaming: 10.3 * GB,
+    net: 150.48 * GB,
+  },
+
+  {
+    date: "2026-12-09",
+    number: "379",
+    amount: 26.36, // ważne do 24 grudnia 2027
+    net: 0 * GB,
+    roaming: 10.31 * GB,
+    min: "1:22",
+    sms: 130,
+    operations: [],
+  },
+
+  {
     date: "2026-12-05",
     number: "183",
     amount: 1.95, // ważne do 18 grudnia 2027
