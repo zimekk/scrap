@@ -1,4 +1,5 @@
 import { balance as balance2006 } from "./data.2026";
+import { balance as balance2007 } from "./data.2027";
 
 // yyyy-mm-19 183
 // yyyy-mm-15 938
@@ -12,7 +13,7 @@ const GB = 1_000 * MB;
 
 export const operations = [];
 
-export const balance = balance2006.concat(
+export const balance = balance2007.concat(balance2006).concat(
   !operations
     ? []
     : [

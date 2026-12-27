@@ -1,3 +1,10 @@
+export type Balance = (Omit<Item, "amount" | "min" | "net" | "sms"> & {
+  amount?: Item["amount"];
+  min?: Item["min"];
+  net?: Item["net"];
+  sms?: Item["sms"];
+})[];
+
 export interface Operation {
   date: string;
   number: string;
