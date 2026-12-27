@@ -18,6 +18,82 @@ export type Balance = (Omit<Item, "amount" | "min" | "net" | "sms"> & {
 
 export const balance: Balance = [
   {
+    date: "2026-12-27",
+    number: "183",
+    amount: 2.95, // ważne do 18 stycznia 2027
+    net: 2.17 * GB,
+    roaming: 9.28 * GB,
+    min: 108,
+    sms: 84,
+    operations: [],
+  },
+  {
+    date: "2026-12-27",
+    number: "938",
+    amount: 5.29, // ważne do 14 listopada 2027
+    net: 1.29 * GB,
+    roaming: 1.71 * GB,
+    min: 126,
+    sms: 60,
+    // operations: [],
+  },
+  {
+    date: "2026-12-27",
+    number: "379",
+    amount: 1.36, // ważne do 24 grudnia 2027
+    net: 5.81 * GB,
+    roaming: 10.31 * GB,
+    min: "1:22",
+    sms: 130,
+    operations: [],
+  },
+  {
+    date: "2026-12-27",
+    number: "818",
+    amount: 2.97, // ważne do 30 listopada 2027
+    net: 1.82 * GB,
+    roaming: 3.09 * GB,
+    min: 255,
+    sms: 141,
+    // operations: [],
+  },
+  {
+    date: "2026-12-27",
+    number: "828",
+    amount: 4.25, // ważne do 31 grudnia 2027
+    net: 995 * MB,
+    roaming: 12.37 * GB,
+    min: "78:55",
+    sms: 57,
+    operations: [],
+  },
+  {
+    date: "2026-12-27",
+    number: "796",
+    // amount: 143.51, // tracą ważność dziś / stracą ważność jutro / straciły ważność
+    // amount: 148.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    amount: 143.51, // stracą ważność za 5 dni / konto utraciło ważność / tracą ważność dziś
+    // net: 5.46 * GB,
+    net: 6.46 * GB,
+    roaming: 8.6 * GB,
+    min: 10,
+    sms: 100,
+    operations: [
+      { amount: 5 },
+      {
+        amount: -5,
+        net: "1GB", // Pakiet 1 GB na 30 dni
+      },
+    ],
+  },
+  {
+    date: "2026-12-27",
+    number: "102",
+    roaming: 10.3 * GB,
+    net: 149.3 * GB,
+  },
+
+  {
     date: "2026-12-20",
     number: "183",
     // amount: 1.95, // ważne do 18 grudnia 2027
